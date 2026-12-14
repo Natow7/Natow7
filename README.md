@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Natnael Tariku banner" />
+<img src="/banner.svg" width="100%" alt="Natnael Tariku banner" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-00ff9c?style=flat-square&logo=googlechrome&logoColor=black)](YOUR-PORTFOLIO-URL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natnael-tariku/)
