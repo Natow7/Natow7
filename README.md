@@ -20,7 +20,6 @@ natnael_tariku // Software Engineering @ ASTU
   Pen Testing     [██████░░░░]
   Cloud & DevOps  [████░░░░░░]
 
-~$ ./open_to --internships --collaboration --open-source
 ```
 
 <div align="center">
