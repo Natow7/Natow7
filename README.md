@@ -22,6 +22,6 @@
 <img src="https://skillicons.dev/icons?i=java,js,python,php,react,tailwind,laravel,nodejs,mysql,postgres,mongodb,linux,docker,git&perline=14&theme=dark" /><br/>
 <sub>Kali Linux · Burp Suite · CTF · Pen Testing</sub> 
 
-**[ 🌐 Full story, projects & write-ups on my portfolio → YOUR-PORTFOLIO-URL ](YOUR-PORTFOLIO-URL)**
+**[ 🌐 Full story, projects & write-ups on my portfolio →](YOUR-PORTFOLIO-URL)**
 
 </div>
