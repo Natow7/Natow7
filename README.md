@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Natow7/Natow7/main/assets/banner.svg" width="100%" alt="Natnael Tariku banner" />
+<img src="https://raw.githubusercontent.com/Natow7/Natow7/main/banner.svg" width="100%" alt="Natnael Tariku banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=00FF9C&center=true&vCenter=true&width=700&height=40&lines=%3E+Building+practical+software+solutions;%3E+Breaking+things+in+labs%2C+securing+them+in+code;%3E+Code.+Secure.+Innovate." alt="Typing" />
 
